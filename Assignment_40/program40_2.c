@@ -5,7 +5,8 @@
 
 int CountSmall(char FName[])
 {
-    int fd = 0, iRet = 0, iCount = 0;
+    int fd = 0, iRet = 0;
+    int iCount = 0;
     char cArr[1024] = {'\0'};
 
     fd = open(FName, O_RDONLY);
